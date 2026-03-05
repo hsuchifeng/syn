@@ -1,0 +1,28 @@
+{
+  "name": "symphony",
+  "version": "1.0.0",
+  "description": "A long-running automation service that orchestrates coding agents to execute project work by polling issue trackers and running agent sessions in isolated workspaces.",
+  "main": "dist/index.js",
+  "bin": {
+    "symphony": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/cli.js",
+    "dev": "ts-node src/cli.ts"
+  },
+  "keywords": ["symphony", "orchestrator", "coding-agent", "linear", "automation"],
+  "license": "Apache-2.0",
+  "dependencies": {
+    "chokidar": "^3.6.0",
+    "js-yaml": "^4.1.0",
+    "liquidjs": "^10.10.0",
+    "uuid": "^9.0.0"
+  },
+  "devDependencies": {
+    "@types/js-yaml": "^4.0.9",
+    "@types/node": "^20.11.0",
+    "@types/uuid": "^9.0.7",
+    "typescript": "^5.3.3"
+  }
+}
